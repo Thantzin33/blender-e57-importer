@@ -1,11 +1,11 @@
-﻿schema_version = "1.0.0"
+schema_version = "1.0.0"
 id = "e57_point_cloud_viewer"
-version = "0.2.0"
+version = "0.3.0"
 name = "E57 Point Cloud Importer"
-tagline = "Import .e57 point clouds as Blender 5.x Point Cloud objects"
+tagline = "Import .e57 point clouds into Blender 4.x / 5.x"
 maintainer = "Thant Zin Oo <your-email@example.com>"
 type = "add-on"
-blender_version_min = "5.0.0"
+blender_version_min = "4.2.0"
 license = ["SPDX:GPL-3.0-or-later"]
 tags = ["Import-Export"]
 

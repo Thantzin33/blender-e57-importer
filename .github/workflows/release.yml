@@ -1,0 +1,24 @@
+﻿name: Build Blender Extension Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip extension folder
+        run: |
+          mkdir -p dist
+          cd e57_point_cloud_viewer
+          zip -r ../dist/e57_point_cloud_viewer.zip blender_manifest.toml __init__.py
+      - name: Upload Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/e57_point_cloud_viewer.zip

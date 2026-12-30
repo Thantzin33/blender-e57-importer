@@ -1,4 +1,4 @@
-import bpy
+﻿import bpy
 import numpy as np
 from bpy.props import StringProperty, IntProperty, FloatProperty, BoolProperty
 from bpy_extras.io_utils import ImportHelper
